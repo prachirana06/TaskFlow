@@ -1750,7 +1750,14 @@
     .profile-info span,
     .profile-details span,
     .taskflow-navbar kbd,
-    .calendar-weekday {
+    .calendar-weekday,
+    .priority-badge,
+    .task-status,
+    .events-heading p {
         font-size: 11px !important;
+    }
+
+    .calendar-day small {
+        font-size: 10px !important;
     }
 }
