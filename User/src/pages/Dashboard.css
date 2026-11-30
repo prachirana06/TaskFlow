@@ -1716,3 +1716,36 @@
         min-height: 175px;
     }
 }
+
+@media (max-width: 700px) {
+    .taskflow-layout {
+        display: block !important;
+        width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    .taskflow-layout > .sidebar {
+        flex: 0 0 auto !important;
+        width: min(280px, 85vw) !important;
+        min-width: 0 !important;
+        max-width: 85vw !important;
+    }
+
+    .taskflow-main {
+        display: block !important;
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        padding: 12px !important;
+        box-sizing: border-box !important;
+        overflow-x: hidden !important;
+    }
+
+    .summary-tag,
+    .sidebar-heading,
+    .welcome-label,
+    .sidebar-version {
+        font-size: 11px !important;
+    }
+}

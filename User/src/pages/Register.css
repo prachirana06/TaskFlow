@@ -516,16 +516,25 @@
     .register-form-container h2 {
         font-size: 26px;
     }
+
+    .register-theme-toggle {
+        top: 14px !important;
+        right: 14px !important;
+        width: 42px !important;
+        height: 42px !important;
+    }
 }
 
 /* FIX EXTRA WHITE SPACE */
 
-.register-main {
-    margin-left: 0 !important;
-    width: 52% !important;
-    flex: 0 0 52% !important;
-    min-width: 0 !important;
-    box-sizing: border-box;
+@media (min-width: 651px) {
+    .register-main {
+        margin-left: 0 !important;
+        width: 52% !important;
+        flex: 0 0 52% !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
 }
 
 .register-theme-toggle {
