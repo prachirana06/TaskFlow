@@ -1745,7 +1745,12 @@
     .summary-tag,
     .sidebar-heading,
     .welcome-label,
-    .sidebar-version {
+    .sidebar-version,
+    .brand-details p,
+    .profile-info span,
+    .profile-details span,
+    .taskflow-navbar kbd,
+    .calendar-weekday {
         font-size: 11px !important;
     }
 }
