@@ -689,6 +689,7 @@
     width: 100%;
     flex: 0 0 auto;
     min-height: auto;
+    margin: 0;
     padding: 75px 18px 35px;
   }
 
